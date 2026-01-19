@@ -1,0 +1,141 @@
+[2026-01-05 20:17:49] Training DeepPBI-KG
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+/home/minh.nd/miniconda3/envs/DeepPBI-KG/lib/python3.9/site-packages/sklearn/metrics/_classification.py:1565: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", len(result))
+
+construct dataset
+loading data
+train data： (2161, 2676)
+test data： (4444, 2676)
+define relate parameter
+DNN(
+  (encoder): Sequential(
+    (0): Linear(in_features=2676, out_features=1024, bias=True)
+    (1): ReLU()
+    (2): Linear(in_features=1024, out_features=512, bias=True)
+    (3): ReLU()
+    (4): Linear(in_features=512, out_features=256, bias=True)
+    (5): ReLU()
+    (6): Linear(in_features=256, out_features=128, bias=True)
+    (7): ReLU()
+    (8): Linear(in_features=128, out_features=64, bias=True)
+    (9): ReLU()
+    (10): Linear(in_features=64, out_features=1, bias=True)
+    (11): Sigmoid()
+  )
+)
+define loss function、optimizer
+initialize relate parameter 
+start main iteration
+[sklearn_metrics] Epoch:0 loss:0.6931 accuracy:0.5053 precision:0.2527 recall:0.5000 f1:0.3357
+[sklearn_metrics] Epoch:1 loss:0.6931 accuracy:0.5053 precision:0.2527 recall:0.5000 f1:0.3357
+[sklearn_metrics] Epoch:2 loss:0.6931 accuracy:0.5053 precision:0.2527 recall:0.5000 f1:0.3357
+[sklearn_metrics] Epoch:3 loss:0.6931 accuracy:0.5053 precision:0.2527 recall:0.5000 f1:0.3357
+[sklearn_metrics] Epoch:4 loss:0.6931 accuracy:0.5053 precision:0.2527 recall:0.5000 f1:0.3357
+[sklearn_metrics] Epoch:5 loss:0.6931 accuracy:0.5053 precision:0.2527 recall:0.5000 f1:0.3357
+[sklearn_metrics] Epoch:6 loss:0.6931 accuracy:0.5053 precision:0.2527 recall:0.5000 f1:0.3357
+[sklearn_metrics] Epoch:7 loss:0.6931 accuracy:0.5053 precision:0.2527 recall:0.5000 f1:0.3357
+[sklearn_metrics] Epoch:8 loss:0.6931 accuracy:0.5053 precision:0.2527 recall:0.5000 f1:0.3357
+[sklearn_metrics] Epoch:9 loss:0.6931 accuracy:0.5053 precision:0.2527 recall:0.5000 f1:0.3357
+[sklearn_metrics] Epoch:10 loss:0.6931 accuracy:0.5053 precision:0.2527 recall:0.5000 f1:0.3357
+[sklearn_metrics] Epoch:11 loss:0.6931 accuracy:0.5053 precision:0.2527 recall:0.5000 f1:0.3357
+[sklearn_metrics] Epoch:12 loss:0.6931 accuracy:0.5053 precision:0.2527 recall:0.5000 f1:0.3357
+[sklearn_metrics] Epoch:13 loss:0.6931 accuracy:0.5053 precision:0.2527 recall:0.5000 f1:0.3357
+[sklearn_metrics] Epoch:14 loss:0.6931 accuracy:0.5053 precision:0.2527 recall:0.5000 f1:0.3357
+[sklearn_metrics] Epoch:15 loss:0.6931 accuracy:0.5053 precision:0.2527 recall:0.5000 f1:0.3357
+[sklearn_metrics] Epoch:16 loss:0.6931 accuracy:0.5053 precision:0.2527 recall:0.5000 f1:0.3357
+[sklearn_metrics] Epoch:17 loss:0.6931 accuracy:0.5053 precision:0.2527 recall:0.5000 f1:0.3357
+[sklearn_metrics] Epoch:18 loss:0.6931 accuracy:0.5053 precision:0.2527 recall:0.5000 f1:0.3357
+[sklearn_metrics] Epoch:19 loss:0.6931 accuracy:0.5053 precision:0.2527 recall:0.5000 f1:0.3357
+[sklearn_metrics] Epoch:20 loss:0.6931 accuracy:0.5053 precision:0.2527 recall:0.5000 f1:0.3357
+[sklearn_metrics] Epoch:21 loss:0.6931 accuracy:0.5053 precision:0.2527 recall:0.5000 f1:0.3357
+[sklearn_metrics] Epoch:22 loss:0.6931 accuracy:0.5053 precision:0.2527 recall:0.5000 f1:0.3357
+[sklearn_metrics] Epoch:23 loss:0.6931 accuracy:0.5053 precision:0.2527 recall:0.5000 f1:0.3357
+[sklearn_metrics] Epoch:24 loss:0.6931 accuracy:0.5053 precision:0.2527 recall:0.5000 f1:0.3357
+[sklearn_metrics] Epoch:25 loss:0.6931 accuracy:0.5053 precision:0.2527 recall:0.5000 f1:0.3357
+[sklearn_metrics] Epoch:26 loss:0.6931 accuracy:0.5053 precision:0.2527 recall:0.5000 f1:0.3357
+[sklearn_metrics] Epoch:27 loss:0.6931 accuracy:0.5053 precision:0.2527 recall:0.5000 f1:0.3357
+[sklearn_metrics] Epoch:28 loss:0.6931 accuracy:0.5053 precision:0.2527 recall:0.5000 f1:0.3357
+[sklearn_metrics] Epoch:29 loss:0.6931 accuracy:0.5053 precision:0.2527 recall:0.5000 f1:0.3357
+              precision    recall  f1-score   support
+
+           0       0.00      0.00      0.00      2059
+           1       0.54      1.00      0.70      2385
+
+    accuracy                           0.54      4444
+   macro avg       0.27      0.50      0.35      4444
+weighted avg       0.29      0.54      0.37      4444
+
+[[   0 2059]
+ [   0 2385]]
+[sklearn_metrics] accuracy:0.5367 precision:0.2683 recall:0.5000 f1:0.3492
+AUPR :  0.7683393339333933
+AUC :  0.5
+--- 197.35159873962402 seconds ---
+
+[2026-01-05 20:21:09] Done

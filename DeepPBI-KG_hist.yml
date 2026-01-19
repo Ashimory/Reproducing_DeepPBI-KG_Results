@@ -1,0 +1,21 @@
+name: DeepPBI-KG
+channels:
+  - bioconda
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - shap
+  - ipykernel
+  - matplotlib
+  - pytorch
+  - blast[version='<2.10']
+  - biopython=1.78
+  - xgboost
+  - dominate
+  - prokka=1.12
+  - pytorch-cpu=1.9
+  - openpyxl
+  - xlsxwriter
+prefix: /home/minh.nd/miniconda3/envs/DeepPBI-KG
